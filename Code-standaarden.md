@@ -7,8 +7,8 @@ Bij het geven van commentaar houden wij met het volgende rekening:
 * Om verschillende stukken code binnen één document te scheiden, wordt een van de volgende standaarden gebruikt;
 > * HTML
 > `<!--------------------->
-> <!-Titel van sectie->
-> <!--------------------->`
+ <!-Titel van sectie->
+ <!--------------------->`
 > * CSS
 > `Test`
 > * Javascript
