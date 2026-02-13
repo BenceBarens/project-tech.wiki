@@ -1,5 +1,3 @@
-# Code standaarden
-
 ## Commentaar
 Bij het geven van commentaar houden wij met het volgende rekening:
 * Bij JS-functies gebruiken we één comment die boven de functie staat om de gehele functie uit te leggen, en staan er dus geen comments tussendoor
