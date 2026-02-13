@@ -1,5 +1,5 @@
 ## Algemeen
-Alle beschrijvingen, al het commentaar, alle namen van variabelen en alle overige zaken die in het Nederlands kunnen worden geschreven, zijn in het Nederlands.
+Alle beschrijvingen, al het commentaar, alle namen van variabelen en alle overige zaken die in het Nederlands kunnen worden geschreven, zijn in het Nederlands. We vermijden gebruik van dubbele of onnodige code. 
 
 ## Commentaar
 Bij het geven van commentaar houden wij met het volgende rekening:
@@ -41,9 +41,9 @@ Voor het schrijven van JavaScript houden we de volgende richtlijnen aan:
 * Voor naamgeving van variabelen of constanten wordt camelCase gebruikt (`ditIsEenVariabele`)
 * Functies worden altijd uitgeschreven, arrow-functies (`(test, test) => {functie}`) worden dus niet gebruikt
 * Code wordt geschreven in chronologische volgorde van gebeurtenissen, niet door onderdelen als functies, variabelen en constanten te verzamelen
-* We gebruiken geen 
+* We gebruiken geen Template Literals (`console.log(``Hello, ${firstName}!``)`), maar altijd +-Operators (`console.log(greeting + ', ' + name + '!')`)
 * Wanneer meer dan één eigenschap wordt meegegeven aan een functie, worden deze volledig uitgeschreven. Bijvoorbeeld;
-> Niet:
+> **Niet**
 > ```
 > function createMenu(title, body, buttonText, cancellable) {
 >   // ...
@@ -51,7 +51,7 @@ Voor het schrijven van JavaScript houden we de volgende richtlijnen aan:
 >
 > createMenu("Foo", "Bar", "Baz", true);
 > ```
-> Wel:
+> **Wel**
 > ```
 > function createMenu({ title, body, buttonText, cancellable }) {
 >   // ...
