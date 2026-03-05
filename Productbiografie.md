@@ -1,4 +1,4 @@
-## Concept
+##Brainstormen
 > Om tot een concept te komen hebben we allemaal zelf onze ideeën opgeschreven op sticky notes. Onze voorkeur ging eigenlijk al gelijk naar een soort dier adopteer matching app. Totdat we in de les te horen kregen dat dit al heel vaak gedaan is door voorgaande studenten. We hebben er daarom voor gekozen om iets anders te kiezen in hoop om misschien nog enigsinds origineel over te komen.
 
 > Na een flinke discussie kwamen we tot de conclusie om verder te werken aan het 'travel buddy' idee. Met dit idee kan een reiziger, die van plan is om op reis te gaan, of om een al samengestelde reis te delen met andere reizigers. Met dit idee hoef je dus niet meer alleen te reizen en heb je altijd een travel buddy!
@@ -11,6 +11,105 @@
 <img src="https://github.com/user-attachments/assets/a75bc5db-1f12-43ae-b6b5-7a8b97a0334d" alt="WhatsApp Image 2026-03-05 at 11 55 24 (1)" width="400">
 
 <img src="https://github.com/user-attachments/assets/771722b9-2f9f-4fb0-94a2-7bf29c00cd76" alt="WhatsApp Image 2026-03-05 at 11 55 24" width="400">
+
+
+## Concept V1
+>Een reisapp genaamd TwoGo
+
+##Ons idee voor de app:)
+>Ons concept bestaat uit een, voor nu,  mobiele website. Op deze website is het mogelijk om een reismaatje te vinden voor een reis die jij of iemand anders al heb aangemaakt / bedacht. 
+
+Op de website is het mogelijk om een reis te plannen. Tijdens het plannen geef je verschillende specificaties van de reis, zoals budget, datum en activiteiten. Eenmaal de reis aangemaakt kunnen mensen zich inschrijven voor de reis. 
+
+De mensen die zich inschrijven voor de reis, hebben van te voren een korte vragenlijst ingevuld, aan de hand van hun ingevulde voorkeuren krijgen hun een overzicht met reizen waaraan hun gematcht zijn.
+
+Uit de lijst met gematchte reizen kan je dan kiezen waar jij je voor wil inschrijven. Zodra jij je hebt ingeschreven voor zo’n reis sta je in feite in ‘in afwachting’. Dit houd in dat de maker van de reis kijkt of hij of zij met jou op reis wil. Zodra dit het geval is zijn jullie een match en kunnen jullie samen de reis verder bespreken. Mocht je afgewezen worden dan sta je niet meer ingeschreven voor de reis, en kan je je eventueel inschrijven voor een andere reis. 
+
+De korte vragenlijst die de gebruiker moet invullen bestaat uit 5 simpele vragen. Zoals hun budget, land van bestemming, datum en wat voor soort reis je wil maken, dus wil je liever een stedentrip maken of ga je liever kamperen. Nadat de persoon de 5 vragen heeft beantwoord, krijgt hij of zij de mogelijkheid de match verder te personaliseren. Mocht de gebruiker hier voor hebben gekozen kan hij de match filteren op vragen zoals gender, geloof, leeftijd etc. 
+
+
+****Dit is nog niet zeker****
+In het kader van privacy is er voor gekozen om op de homepage alleen reizen te laten zien, zonder de gegevens van de persoon die deze reis heeft aangemaakt. Hiermee willen wij voorkomen dat een gebruiker met verkeerde intenties de vragenlijst manipuleert om ervoor te zorgen dat deze gekoppeld word aan de persoon in plaats van de reis zelf. De gebruiker kan alleen nadat hij de vragenlijst heeft ingevuld, en dus enkel op de reis is gematch, de gegevens van de persoon inzien die de reis heeft aangemaakt. 
+
+De uitzondering hierop is dat de gebruiker die de reis heeft aangemaakt wel een gebruiker kan koppelen (via een gedeelde link) aan zijn of haar reis doormiddel van een persoonlijk gebruikers ID. (de vragenlijst komt dan te vervallen)
+
+ 
+
+Daarnaast beschikt de app over een functie om de reizen waar jij aan gekoppeld bent op te slaan. 
+
+
+##JOB stories
+>Zelf bedacht
+*Wanneer ik een reis aanmaak, wil ik kunnen invullen met hoeveel personen ik wil reizen, zodat ik een nieuwe vriendengroep heb.
+Wanneer ik onverwachts niet meer kan, wil ik mij kunnen uitschrijven voor de reis, zodat ik mijn plek kan afstaan aan iemand die wel kan.
+Wanneer ik een nieuw iemand heb leren kennen, wil ik wil ik deze persoon kunnen volgen, zodat ik hem/haar snel kan terugvinden.
+Wanneer ik mij heb ingeschreven voor een reis, wil ik een melding krijgen als er iets wijzigt, zodat ik altijd op de hoogte ben van de reis.
+Wanneer iemand zich heeft ingeschreven voor mijn reis, wil ik wil ik zelf personen kunnen toevoegen aan mijn reis, zodat ik met iemand reis met dezelfde interesses.
+Wanneer ik mijn inlog gegevens nie meer weet, wil ik mijn wachtwoord/ gegevens kunnen wijzigen, zodat ik mijn account kan blijven gebruiken.
+Wanneer ik een reis zoek, wil ik de reis in mijn eigen taal zien , zodat ik geen moeite heb om te snappen wat er staat
+Wanneer ik een onbekend land in een rei zie staan, wil ik meer informatie kunnen lezen over dat land , zodat ik weet of het land past bij mijn interesses.
+Wanneer ik een reis heb gevonden die aan mijn voorkeuren voldoet, wil ik de reis kunnen opslaan , zodat ik de reis gemakkelijk kan terug vinden.
+Wanneer ik meer informatie wil over de reis zelf, wil ik vragen kunnen stellen aan de maker van de reis , zodat ik antwoorden kan krijgen op mijn vragen.
+
+> Met AI
+*Wanneer ik een unieke route door Vietnam heb samengesteld, wil ik deze kunnen uploaden in de app, zodat anderen mijn schema als inspiratie kunnen gebruiken of kunnen vragen om mee te gaan.
+Wanneer ik op zoek ben naar een reisgenoot voor een specifieke activiteit, wil ik mijn budget en reisstijl (bijv. backpacken vs. luxe) kunnen aangeven, zodat ik alleen matches krijg die dezelfde verwachtingen hebben.
+Wanneer ik een potentiële travel buddy heb gevonden, wil ik zijn of haar eerdere ervaringen en beoordelingen van andere reizigers kunnen zien, zodat ik me veilig voel om daadwerkelijk af te spreken.
+Wanneer ik als vrouw alleen op reis ga, wil ik kunnen filteren op alleen vrouwelijke reizigers, zodat ik met een gerust hart een gedeelde accommodatie of rit kan boeken.
+Wanneer ik ergens alleen op een terras zit en me een beetje eenzaam voel, wil ik via een kaart zien welke andere "buddies" op dit moment in dezelfde stad zijn, zodat ik ze een berichtje kan sturen voor een spontaan drankje.
+Wanneer ik in een land ben waar ik de taal niet spreek, wil ik een buddy vinden die de lokale taal wel beheerst of al langer in het land is, zodat ik makkelijker in contact kom met de lokale cultuur.
+
+##Interacties:
+>account en profiel
+*M - Registreren / inloggen / uitloggen
+S - Wachtwoord vergeten  (job story: “wachtwoord/gegevens kwijt”)
+M Profiel aanmaken en bewerken: bio, leeftijdscategorie, taal, reisstijl, interesses, beschikbaarheid, geslachtsvoorkeuren, geloofsvoorkeuren, cultuurvoorkeuren medereizigers)
+S - Privacy-instellingen: wie ziet wat (bijv. alleen na acceptatie volledig profiel)
+C - plug-in op de app om te kiezen welke insta foto’s gekoppeld worden aan je reis (met die kaart)
+
+>Reizen (aanmaken, beheren, info)
+*M - Reis aanmaken (job story: “nieuwe reis aanmaken”)
+S - Reis kunnen uploaden die al samengesteld was
+C - Reis kunnen delen met familie of vrienden
+M - gegevens kunnen invullen, zoals: land/regio, data (of periode), duur, type (1-op-1 of groep), max. personen, beschrijving, kostenindicatie, tags/interesses
+M - Reisdetailpagina met alle info overzichtelijk (job story:  “meer info over reis”)
+S - Reis bewerken / afmelden  (job story: “onverwachts niet meer kan, reis aanpassen”)
+S - Reis opslaan (bookmark/favorieten) (job story: “reis kunnen opslaan”)
+
+>Feed & matching
+*M -direct nadat app bekeken is, beginnen met voorkeuren instellen ( vragenlijst landen, interesses, reisstijl) zodat feed meteen klopt
+M - Feed met relevante reizen (reiziger koppelen aan reis overeenkomend met aangegeven interesses)
+M - Matching op basis van voorkeuren (minimaal: land + periode, liefst ook interesses/budget/reisstijl)
+S - sorteren op: meest relevant, nieuw, binnenkort, matchscore
+C - kunnen zoeken op locatie naar de dichtstbijzijnde medereiziger (eenzaam ):)
+C - matchen met een local / een reiziger die de taal spreekt van het desbetreffende land 
+
+>Aanmelden & acceptatie (maker bepaalt)
+*M  - Aanmeldknop om te kiezen voor een reis + korte motivatie/intro bericht (job story: “ik wil mij inschrijven”)
+M - Aanvragenlijst voor de maker: wordt verwerkt/geaccepteerd/afgewezen + aantal plekken over (job story: “zien hoeveel personen mee willen”)
+S - Deelnemersbeheer: verwijderen (met reden optioneel), reis sluiten als het vol zit 
+
+>Communicatie & vragen
+*C - beheerder kan algemene berichten aanmaken. Deelnemers kunnen duim omhoog of omlaag doen
+C - socials kunnen door de beheerder gekoppeld worden aan de reis.
+
+>Meldingen (notificaties)S
+*Push/in-app notificaties voor:
+nieuwe aanmelding op je reis (job story: “melding krijgen als iemand inschrijft”)
+acceptatie/weigering van je aanmelding
+beheerdersbericht
+updates aan reis (datum/omschrijving gewijzigd) (job story: “info veranderd, ik wil update”)
+
+>Veiligheid & vertrouwen
+*S - eerdere ervaringen en beoordelingen van andere reizigers m.b.t. de beheerder
+S - Rapporteren / blokkeren van gebruikers
+W -  tweestapsverificatie
+C - Community regels + “safety tips” bij eerste match
+
+>Extra's
+* S -Zoekbalk waaemee je kan zoeken op land/keyword
+
+
 
 ## API's
 We hebben de volgende API's gevonden:
