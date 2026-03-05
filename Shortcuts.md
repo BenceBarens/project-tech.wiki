@@ -8,4 +8,5 @@
 * checken op welke branch je bent
 > git branch
 
-## 
+## Terminal laten draaien 
+> npm run dev
