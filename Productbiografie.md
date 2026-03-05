@@ -1,4 +1,4 @@
-##Brainstormen
+## Brainstormen
 > Om tot een concept te komen hebben we allemaal zelf onze ideeën opgeschreven op sticky notes. Onze voorkeur ging eigenlijk al gelijk naar een soort dier adopteer matching app. Totdat we in de les te horen kregen dat dit al heel vaak gedaan is door voorgaande studenten. We hebben er daarom voor gekozen om iets anders te kiezen in hoop om misschien nog enigsinds origineel over te komen.
 
 > Na een flinke discussie kwamen we tot de conclusie om verder te werken aan het 'travel buddy' idee. Met dit idee kan een reiziger, die van plan is om op reis te gaan, of om een al samengestelde reis te delen met andere reizigers. Met dit idee hoef je dus niet meer alleen te reizen en heb je altijd een travel buddy!
@@ -38,7 +38,7 @@ De uitzondering hierop is dat de gebruiker die de reis heeft aangemaakt wel een 
 Daarnaast beschikt de app over een functie om de reizen waar jij aan gekoppeld bent op te slaan. 
 
 
-##JOB stories
+## JOB stories
 >Zelf bedacht
 * Wanneer ik een reis aanmaak, wil ik kunnen invullen met hoeveel personen ik wil reizen, zodat ik een nieuwe vriendengroep heb.
 * Wanneer ik onverwachts niet meer kan, wil ik mij kunnen uitschrijven voor de reis, zodat ik mijn plek kan afstaan aan iemand die wel kan.
