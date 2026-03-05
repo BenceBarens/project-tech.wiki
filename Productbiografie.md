@@ -1,5 +1,5 @@
 ## Concept
-![WhatsApp Image 2026-03-05 at 11 55 24 (4)](https://github.com/user-attachments/assets/6c0100b9-62e7-4a74-ad18-207e8e465e0c) <img src="image.png" width="400" height="700">
+<img src="https://github.com/user-attachments/assets/6c0100b9-62e7-4a74-ad18-207e8e465e0c" width="400">
 ![WhatsApp Image 2026-03-05 at 11 55 24 (3)](https://github.com/user-attachments/assets/7d71dd3e-64d5-451d-a898-257ad1ff8a4d)
 ![WhatsApp Image 2026-03-05 at 11 55 24 (2)](https://github.com/user-attachments/assets/e34d8445-22e0-48d5-9126-88e281a4e534)
 ![WhatsApp Image 2026-03-05 at 11 55 24 (1)](https://github.com/user-attachments/assets/a75bc5db-1f12-43ae-b6b5-7a8b97a0334d)
