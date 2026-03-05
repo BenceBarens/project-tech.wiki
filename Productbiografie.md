@@ -59,7 +59,7 @@ Daarnaast beschikt de app over een functie om de reizen waar jij aan gekoppeld b
 * Wanneer ik ergens alleen op een terras zit en me een beetje eenzaam voel, wil ik via een kaart zien welke andere "buddies" op dit moment in dezelfde stad zijn, zodat ik ze een berichtje kan sturen voor een spontaan drankje.
 * Wanneer ik in een land ben waar ik de taal niet spreek, wil ik een buddy vinden die de lokale taal wel beheerst of al langer in het land is, zodat ik makkelijker in contact kom met de lokale cultuur.
 
-##Interacties:
+## Interacties:
 >account en profiel
 * M - Registreren / inloggen / uitloggen
 * S - Wachtwoord vergeten  (job story: “wachtwoord/gegevens kwijt”)
