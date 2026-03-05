@@ -64,4 +64,7 @@ Voor het schrijven van JavaScript houden we de volgende richtlijnen aan:
 >   cancellable: true
 > });
 > ```
-* Volgende punt
+
+## API's
+We hebben de volgende API's gevonden:
+> https://restcountries.com/ | Heeft informatie over 250+ landen wat betreft de naam van het land, de vlag, munteenheid, hoofdstad, etc
