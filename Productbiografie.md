@@ -40,71 +40,71 @@ Daarnaast beschikt de app over een functie om de reizen waar jij aan gekoppeld b
 
 ##JOB stories
 >Zelf bedacht
-*Wanneer ik een reis aanmaak, wil ik kunnen invullen met hoeveel personen ik wil reizen, zodat ik een nieuwe vriendengroep heb.
-Wanneer ik onverwachts niet meer kan, wil ik mij kunnen uitschrijven voor de reis, zodat ik mijn plek kan afstaan aan iemand die wel kan.
-Wanneer ik een nieuw iemand heb leren kennen, wil ik wil ik deze persoon kunnen volgen, zodat ik hem/haar snel kan terugvinden.
-Wanneer ik mij heb ingeschreven voor een reis, wil ik een melding krijgen als er iets wijzigt, zodat ik altijd op de hoogte ben van de reis.
-Wanneer iemand zich heeft ingeschreven voor mijn reis, wil ik wil ik zelf personen kunnen toevoegen aan mijn reis, zodat ik met iemand reis met dezelfde interesses.
-Wanneer ik mijn inlog gegevens nie meer weet, wil ik mijn wachtwoord/ gegevens kunnen wijzigen, zodat ik mijn account kan blijven gebruiken.
-Wanneer ik een reis zoek, wil ik de reis in mijn eigen taal zien , zodat ik geen moeite heb om te snappen wat er staat
-Wanneer ik een onbekend land in een rei zie staan, wil ik meer informatie kunnen lezen over dat land , zodat ik weet of het land past bij mijn interesses.
-Wanneer ik een reis heb gevonden die aan mijn voorkeuren voldoet, wil ik de reis kunnen opslaan , zodat ik de reis gemakkelijk kan terug vinden.
-Wanneer ik meer informatie wil over de reis zelf, wil ik vragen kunnen stellen aan de maker van de reis , zodat ik antwoorden kan krijgen op mijn vragen.
+* Wanneer ik een reis aanmaak, wil ik kunnen invullen met hoeveel personen ik wil reizen, zodat ik een nieuwe vriendengroep heb.
+* Wanneer ik onverwachts niet meer kan, wil ik mij kunnen uitschrijven voor de reis, zodat ik mijn plek kan afstaan aan iemand die wel kan.
+* Wanneer ik een nieuw iemand heb leren kennen, wil ik wil ik deze persoon kunnen volgen, zodat ik hem/haar snel kan terugvinden.
+* Wanneer ik mij heb ingeschreven voor een reis, wil ik een melding krijgen als er iets wijzigt, zodat ik altijd op de hoogte ben van de reis.
+* Wanneer iemand zich heeft ingeschreven voor mijn reis, wil ik wil ik zelf personen kunnen toevoegen aan mijn reis, zodat ik met iemand reis met dezelfde interesses.
+* Wanneer ik mijn inlog gegevens nie meer weet, wil ik mijn wachtwoord/ gegevens kunnen wijzigen, zodat ik mijn account kan blijven gebruiken.
+* Wanneer ik een reis zoek, wil ik de reis in mijn eigen taal zien , zodat ik geen moeite heb om te snappen wat er staat
+* Wanneer ik een onbekend land in een rei zie staan, wil ik meer informatie kunnen lezen over dat land , zodat ik weet of het land past bij mijn interesses.
+* Wanneer ik een reis heb gevonden die aan mijn voorkeuren voldoet, wil ik de reis kunnen opslaan , zodat ik de reis gemakkelijk kan terug vinden.
+* Wanneer ik meer informatie wil over de reis zelf, wil ik vragen kunnen stellen aan de maker van de reis , zodat ik antwoorden kan krijgen op mijn vragen.
 
 > Met AI
-*Wanneer ik een unieke route door Vietnam heb samengesteld, wil ik deze kunnen uploaden in de app, zodat anderen mijn schema als inspiratie kunnen gebruiken of kunnen vragen om mee te gaan.
-Wanneer ik op zoek ben naar een reisgenoot voor een specifieke activiteit, wil ik mijn budget en reisstijl (bijv. backpacken vs. luxe) kunnen aangeven, zodat ik alleen matches krijg die dezelfde verwachtingen hebben.
-Wanneer ik een potentiële travel buddy heb gevonden, wil ik zijn of haar eerdere ervaringen en beoordelingen van andere reizigers kunnen zien, zodat ik me veilig voel om daadwerkelijk af te spreken.
-Wanneer ik als vrouw alleen op reis ga, wil ik kunnen filteren op alleen vrouwelijke reizigers, zodat ik met een gerust hart een gedeelde accommodatie of rit kan boeken.
-Wanneer ik ergens alleen op een terras zit en me een beetje eenzaam voel, wil ik via een kaart zien welke andere "buddies" op dit moment in dezelfde stad zijn, zodat ik ze een berichtje kan sturen voor een spontaan drankje.
-Wanneer ik in een land ben waar ik de taal niet spreek, wil ik een buddy vinden die de lokale taal wel beheerst of al langer in het land is, zodat ik makkelijker in contact kom met de lokale cultuur.
+* Wanneer ik een unieke route door Vietnam heb samengesteld, wil ik deze kunnen uploaden in de app, zodat anderen mijn schema als inspiratie kunnen gebruiken of kunnen vragen om mee te gaan.
+* Wanneer ik op zoek ben naar een reisgenoot voor een specifieke activiteit, wil ik mijn budget en reisstijl (bijv. backpacken vs. luxe) kunnen aangeven, zodat ik alleen matches krijg die dezelfde verwachtingen hebben.
+* Wanneer ik een potentiële travel buddy heb gevonden, wil ik zijn of haar eerdere ervaringen en beoordelingen van andere reizigers kunnen zien, zodat ik me veilig voel om daadwerkelijk af te spreken.
+* Wanneer ik als vrouw alleen op reis ga, wil ik kunnen filteren op alleen vrouwelijke reizigers, zodat ik met een gerust hart een gedeelde accommodatie of rit kan boeken.
+* Wanneer ik ergens alleen op een terras zit en me een beetje eenzaam voel, wil ik via een kaart zien welke andere "buddies" op dit moment in dezelfde stad zijn, zodat ik ze een berichtje kan sturen voor een spontaan drankje.
+* Wanneer ik in een land ben waar ik de taal niet spreek, wil ik een buddy vinden die de lokale taal wel beheerst of al langer in het land is, zodat ik makkelijker in contact kom met de lokale cultuur.
 
 ##Interacties:
 >account en profiel
-*M - Registreren / inloggen / uitloggen
-S - Wachtwoord vergeten  (job story: “wachtwoord/gegevens kwijt”)
-M Profiel aanmaken en bewerken: bio, leeftijdscategorie, taal, reisstijl, interesses, beschikbaarheid, geslachtsvoorkeuren, geloofsvoorkeuren, cultuurvoorkeuren medereizigers)
-S - Privacy-instellingen: wie ziet wat (bijv. alleen na acceptatie volledig profiel)
-C - plug-in op de app om te kiezen welke insta foto’s gekoppeld worden aan je reis (met die kaart)
+* M - Registreren / inloggen / uitloggen
+* S - Wachtwoord vergeten  (job story: “wachtwoord/gegevens kwijt”)
+* M Profiel aanmaken en bewerken: bio, leeftijdscategorie, taal, reisstijl, interesses, beschikbaarheid, geslachtsvoorkeuren, geloofsvoorkeuren, cultuurvoorkeuren medereizigers)
+* S - Privacy-instellingen: wie ziet wat (bijv. alleen na acceptatie volledig profiel)
+* C - plug-in op de app om te kiezen welke insta foto’s gekoppeld worden aan je reis (met die kaart)
 
 >Reizen (aanmaken, beheren, info)
-*M - Reis aanmaken (job story: “nieuwe reis aanmaken”)
-S - Reis kunnen uploaden die al samengesteld was
-C - Reis kunnen delen met familie of vrienden
-M - gegevens kunnen invullen, zoals: land/regio, data (of periode), duur, type (1-op-1 of groep), max. personen, beschrijving, kostenindicatie, tags/interesses
-M - Reisdetailpagina met alle info overzichtelijk (job story:  “meer info over reis”)
-S - Reis bewerken / afmelden  (job story: “onverwachts niet meer kan, reis aanpassen”)
-S - Reis opslaan (bookmark/favorieten) (job story: “reis kunnen opslaan”)
+* M - Reis aanmaken (job story: “nieuwe reis aanmaken”)
+* S - Reis kunnen uploaden die al samengesteld was
+* C - Reis kunnen delen met familie of vrienden
+* M - gegevens kunnen invullen, zoals: land/regio, data (of periode), duur, type (1-op-1 of groep), max. personen, beschrijving, kostenindicatie, tags/interesses
+* M - Reisdetailpagina met alle info overzichtelijk (job story:  “meer info over reis”)
+* S - Reis bewerken / afmelden  (job story: “onverwachts niet meer kan, reis aanpassen”)
+* S - Reis opslaan (bookmark/favorieten) (job story: “reis kunnen opslaan”)
 
 >Feed & matching
-*M -direct nadat app bekeken is, beginnen met voorkeuren instellen ( vragenlijst landen, interesses, reisstijl) zodat feed meteen klopt
-M - Feed met relevante reizen (reiziger koppelen aan reis overeenkomend met aangegeven interesses)
-M - Matching op basis van voorkeuren (minimaal: land + periode, liefst ook interesses/budget/reisstijl)
-S - sorteren op: meest relevant, nieuw, binnenkort, matchscore
-C - kunnen zoeken op locatie naar de dichtstbijzijnde medereiziger (eenzaam ):)
-C - matchen met een local / een reiziger die de taal spreekt van het desbetreffende land 
+* M -direct nadat app bekeken is, beginnen met voorkeuren instellen ( vragenlijst landen, interesses, reisstijl) zodat feed meteen klopt
+* M - Feed met relevante reizen (reiziger koppelen aan reis overeenkomend met aangegeven interesses)
+* M - Matching op basis van voorkeuren (minimaal: land + periode, liefst ook interesses/budget/reisstijl)
+* S - sorteren op: meest relevant, nieuw, binnenkort, matchscore
+* C - kunnen zoeken op locatie naar de dichtstbijzijnde medereiziger (eenzaam ):)
+* C - matchen met een local / een reiziger die de taal spreekt van het desbetreffende land 
 
 >Aanmelden & acceptatie (maker bepaalt)
-*M  - Aanmeldknop om te kiezen voor een reis + korte motivatie/intro bericht (job story: “ik wil mij inschrijven”)
-M - Aanvragenlijst voor de maker: wordt verwerkt/geaccepteerd/afgewezen + aantal plekken over (job story: “zien hoeveel personen mee willen”)
-S - Deelnemersbeheer: verwijderen (met reden optioneel), reis sluiten als het vol zit 
+* M  - Aanmeldknop om te kiezen voor een reis + korte motivatie/intro bericht (job story: “ik wil mij inschrijven”)
+* M - Aanvragenlijst voor de maker: wordt verwerkt/geaccepteerd/afgewezen + aantal plekken over (job story: “zien hoeveel personen mee willen”)
+* S - Deelnemersbeheer: verwijderen (met reden optioneel), reis sluiten als het vol zit 
 
 >Communicatie & vragen
-*C - beheerder kan algemene berichten aanmaken. Deelnemers kunnen duim omhoog of omlaag doen
-C - socials kunnen door de beheerder gekoppeld worden aan de reis.
+* C - beheerder kan algemene berichten aanmaken. Deelnemers kunnen duim omhoog of omlaag doen
+* C - socials kunnen door de beheerder gekoppeld worden aan de reis.
 
 >Meldingen (notificaties)S
-*Push/in-app notificaties voor:
-nieuwe aanmelding op je reis (job story: “melding krijgen als iemand inschrijft”)
-acceptatie/weigering van je aanmelding
-beheerdersbericht
-updates aan reis (datum/omschrijving gewijzigd) (job story: “info veranderd, ik wil update”)
+* Push/in-app notificaties voor:
+* nieuwe aanmelding op je reis (job story: “melding krijgen als iemand inschrijft”)
+* acceptatie/weigering van je aanmelding
+* beheerdersbericht
+* updates aan reis (datum/omschrijving gewijzigd) (job story: “info veranderd, ik wil update”)
 
 >Veiligheid & vertrouwen
-*S - eerdere ervaringen en beoordelingen van andere reizigers m.b.t. de beheerder
-S - Rapporteren / blokkeren van gebruikers
-W -  tweestapsverificatie
-C - Community regels + “safety tips” bij eerste match
+* S - eerdere ervaringen en beoordelingen van andere reizigers m.b.t. de beheerder
+* S - Rapporteren / blokkeren van gebruikers
+* W -  tweestapsverificatie
+* C - Community regels + “safety tips” bij eerste match
 
 >Extra's
 * S -Zoekbalk waaemee je kan zoeken op land/keyword
