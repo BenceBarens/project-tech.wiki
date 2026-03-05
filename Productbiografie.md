@@ -3,11 +3,14 @@
 
 > Na een flinke discussie kwamen we tot de conclusie om verder te werken aan het 'travel buddy' idee. Met dit idee kan een reiziger, die van plan is om op reis te gaan, of om een al samengestelde reis te delen met andere reizigers. Met dit idee hoef je dus niet meer alleen te reizen en heb je altijd een travel buddy!
 
-![WhatsApp Image 2026-03-05 at 11 55 24 (4)](https://github.com/user-attachments/assets/6c0100b9-62e7-4a74-ad18-207e8e465e0c)
-![WhatsApp Image 2026-03-05 at 11 55 24 (3)](https://github.com/user-attachments/assets/7d71dd3e-64d5-451d-a898-257ad1ff8a4d)
-![WhatsApp Image 2026-03-05 at 11 55 24 (2)](https://github.com/user-attachments/assets/e34d8445-22e0-48d5-9126-88e281a4e534)
-![WhatsApp Image 2026-03-05 at 11 55 24 (1)](https://github.com/user-attachments/assets/a75bc5db-1f12-43ae-b6b5-7a8b97a0334d)
-![WhatsApp Image 2026-03-05 at 11 55 24](https://github.com/user-attachments/assets/771722b9-2f9f-4fb0-94a2-7bf29c00cd76)
+<img src="https://github.com/user-attachments/assets/6c0100b9-62e7-4a74-ad18-207e8e465e0c" width="400">
+<img src="https://github.com/user-attachments/assets/7d71dd3e-64d5-451d-a898-257ad1ff8a4d" alt="WhatsApp Image 2026-03-05 at 11 55 24 (3)" width="400">
+
+<img src="https://github.com/user-attachments/assets/e34d8445-22e0-48d5-9126-88e281a4e534" alt="WhatsApp Image 2026-03-05 at 11 55 24 (2)" width="400">
+
+<img src="https://github.com/user-attachments/assets/a75bc5db-1f12-43ae-b6b5-7a8b97a0334d" alt="WhatsApp Image 2026-03-05 at 11 55 24 (1)" width="400">
+
+<img src="https://github.com/user-attachments/assets/771722b9-2f9f-4fb0-94a2-7bf29c00cd76" alt="WhatsApp Image 2026-03-05 at 11 55 24" width="400">
 
 ## API's
 We hebben de volgende API's gevonden:
