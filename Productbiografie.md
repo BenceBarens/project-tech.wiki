@@ -127,4 +127,9 @@ BONUS: Google Maps API is waarschijnlijk niet mogelijk om te gebruiken (volgens 
 
 ## Flow
 Om een idee te krijgen met hoe onze website in elkaar gaat zitten en hoeveel pagina's we gaan ontwerpen/coderen, hebben we ervoor gekozen om een flow te maken. Met behulp van de flow hebben we het verdeelt over 2 onderdelen. Deze 2 onderdelen hadden we verdeeld onder groepjes van twee. Twee kandidaten zouden een ontwerp gaan maken voor het inloggen en twee een ontwerp voor de home pagina en hoe je bij de verschillende pagina's komt. 
+
 <img width="909" height="380" alt="Screenshot uit Figma bestand van de flow van de website" src="https://github.com/user-attachments/assets/49387fcc-868f-42c3-97c1-4308445ef366" />
+
+## Ontwerpen & testjes
+
+<h1>Joey</h1>
