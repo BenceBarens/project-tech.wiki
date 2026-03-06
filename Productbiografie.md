@@ -125,10 +125,15 @@ We hebben de volgende API's gevonden:
 BONUS: Google Maps API is waarschijnlijk niet mogelijk om te gebruiken (volgens Gemini). Hierbij hebben we wel alternatieven gevonden:
 > 5. Leaflet.js - https://leafletjs.com/
 
-## Flow
+## Flow V1
 Om een idee te krijgen met hoe onze website in elkaar gaat zitten en hoeveel pagina's we gaan ontwerpen/coderen, hebben we ervoor gekozen om een flow te maken. Met behulp van de flow hebben we het verdeelt over 2 onderdelen. Deze 2 onderdelen hadden we verdeeld onder groepjes van twee. Twee kandidaten zouden een ontwerp gaan maken voor het inloggen en twee een ontwerp voor de home pagina en hoe je bij de verschillende pagina's komt. 
 
 <img width="909" height="380" alt="Screenshot uit Figma bestand van de flow van de website" src="https://github.com/user-attachments/assets/49387fcc-868f-42c3-97c1-4308445ef366" />
+
+
+## Flow V2
+<img width="1920" height="1080" alt="Slide 16_9 - 1" src="https://github.com/user-attachments/assets/2b920a1a-75d3-4a04-b96f-e460192674d3" />
+
 
 ## Ontwerpen & testjes
 
