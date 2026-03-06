@@ -188,3 +188,19 @@ Met behulp van filter vragen kunnen mensen hun zoekresultaten van een reis speci
   </tr>
 </table>
 
+
+<h2>Guillermo</h2>
+<table> 
+<tr>
+<td><img width="440" height="auto" alt="Welkom" src="https://github.com/user-attachments/assets/8178246d-0a4d-4590-a9b9-15bafafaa238" /><br>Welkomstpagina)</td>
+<td><img width="440" height="auto" alt="Inloggen" src="https://github.com/user-attachments/assets/0af4f0d5-c8be-4892-9d6a-db2174bfafcb" /><br>Inlogpagina</td>
+<td><img width="440" height="auto" alt="Registreren" src="https://github.com/user-attachments/assets/e7a24f77-4358-4659-97b3-b3bda704ae4e" /><br>Registreren</td>
+</tr>
+<tr>
+<td><img width="440" height="auto" alt="Landkeuze-1" src="https://github.com/user-attachments/assets/d6f61943-a22d-43bf-92a9-eb703a73ee0f" /><br>Soort persoon</td>
+<td><img width="440" height="auto" alt="Landkeuze" src="https://github.com/user-attachments/assets/f2e6892a-fa94-46f0-8408-8d87a6518b9a" /><br>Landkeuze</td>
+<td><img width="440" height="auto" alt="Datum" src="https://github.com/user-attachments/assets/cb283932-49cc-4cdd-af03-05210decb02e" /><br>Datum</td>
+<Td><img width="440" height="auto" alt="Budget" src="https://github.com/user-attachments/assets/f2f88d3a-201f-49d9-970f-18d9b6daf14a" /><br>Budget</td>
+</tr>
+</table>
+
