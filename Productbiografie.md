@@ -16,8 +16,8 @@
 ## Concept V1
 >Een reisapp genaamd TwoGo
 
-##Ons idee voor de app:)
->Ons concept bestaat uit een, voor nu,  mobiele website. Op deze website is het mogelijk om een reismaatje te vinden voor een reis die jij of iemand anders al heb aangemaakt / bedacht. 
+## Ons idee voor de app:)
+Ons concept bestaat uit een, voor nu,  mobiele website. Op deze website is het mogelijk om een reismaatje te vinden voor een reis die jij of iemand anders al heb aangemaakt / bedacht. 
 
 Op de website is het mogelijk om een reis te plannen. Tijdens het plannen geef je verschillende specificaties van de reis, zoals budget, datum en activiteiten. Eenmaal de reis aangemaakt kunnen mensen zich inschrijven voor de reis. 
 
