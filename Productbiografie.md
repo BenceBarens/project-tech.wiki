@@ -132,4 +132,18 @@ Om een idee te krijgen met hoe onze website in elkaar gaat zitten en hoeveel pag
 
 ## Ontwerpen & testjes
 
-<h1>Joey</h1>
+<h2>Joey</h2>
+
+Voor de home pagina hebben we met ons groepje ook gelijk getest met welke fonts we voor de titels en subtitels willen gebruiken, vandaar dat er meerdere varianten in staan.
+
+<table>
+  <tr>
+    <td><b>Blok 1</b><br>Info</td>
+    <td><b>Blok 2</b><br>Info</td>
+  </tr>
+</table>
+
+<img width="393" height="852" alt="Home1" src="https://github.com/user-attachments/assets/86fe6a71-a743-49f1-8a88-61bf86626d3f" />
+<img width="393" height="852" alt="Home3" src="https://github.com/user-attachments/assets/a7ee462b-0316-4bfb-95d6-716c2e765098" />
+<img width="393" height="852" alt="Home4" src="https://github.com/user-attachments/assets/1d67dbf3-65f7-4386-baab-c59ab3509c6f" />
+<img width="393" height="852" alt="Home5" src="https://github.com/user-attachments/assets/afd51849-3263-461c-a938-7452238eb32b" />
