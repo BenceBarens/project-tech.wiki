@@ -51,7 +51,7 @@ Daarnaast beschikt de app over een functie om de reizen waar jij aan gekoppeld b
 * Wanneer ik een reis heb gevonden die aan mijn voorkeuren voldoet, wil ik de reis kunnen opslaan , zodat ik de reis gemakkelijk kan terug vinden.
 * Wanneer ik meer informatie wil over de reis zelf, wil ik vragen kunnen stellen aan de maker van de reis , zodat ik antwoorden kan krijgen op mijn vragen.
 
-> Met AI
+> Met behulp van AI: https://gemini.google.com/share/a3971c666ba9
 * Wanneer ik een unieke route door Vietnam heb samengesteld, wil ik deze kunnen uploaden in de app, zodat anderen mijn schema als inspiratie kunnen gebruiken of kunnen vragen om mee te gaan.
 * Wanneer ik op zoek ben naar een reisgenoot voor een specifieke activiteit, wil ik mijn budget en reisstijl (bijv. backpacken vs. luxe) kunnen aangeven, zodat ik alleen matches krijg die dezelfde verwachtingen hebben.
 * Wanneer ik een potentiële travel buddy heb gevonden, wil ik zijn of haar eerdere ervaringen en beoordelingen van andere reizigers kunnen zien, zodat ik me veilig voel om daadwerkelijk af te spreken.
