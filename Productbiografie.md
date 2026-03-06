@@ -204,3 +204,28 @@ Met behulp van filter vragen kunnen mensen hun zoekresultaten van een reis speci
 </tr>
 </table>
 
+
+<h2>Loïs</h2>
+<table> 
+<tr>
+
+</tr>
+<tr>
+<td><img width="440" height="auto" alt="Inloggen" src="https://github.com/user-attachments/assets/cb6b94b4-4b47-4530-8356-6a805f6a532f" />
+</td>
+<td>
+<img width="440" height="auto" alt="Registreren" src="https://github.com/user-attachments/assets/a6149c5e-7a1a-43c6-94aa-7d8d492f877e" />
+</td>
+<td>
+<img width="440" height="auto" alt="Voorkeuren (1)" src="https://github.com/user-attachments/assets/51e58f2b-32fe-4ec9-9da5-c7748fdaa315" />
+</td>
+<Td>
+<img width="440" height="auto" alt="Grid   zoekbalk (1)" src="https://github.com/user-attachments/assets/6129ac9e-8061-453c-ba33-b6a28888b8a2" />
+</td>
+<Td>
+<img width="440" height="auto" alt="Selectie landen (1)" src="https://github.com/user-attachments/assets/46fb4190-7eab-4e9f-89f3-b73ca4bca072" />
+</td>
+
+</tr>
+</table>
+
