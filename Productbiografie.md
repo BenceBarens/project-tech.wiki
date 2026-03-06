@@ -61,53 +61,53 @@ Daarnaast beschikt de app over een functie om de reizen waar jij aan gekoppeld b
 
 ## Interacties:
 >account en profiel
-* M - Registreren / inloggen / uitloggen
-* S - Wachtwoord vergeten  (job story: “wachtwoord/gegevens kwijt”)
-* M Profiel aanmaken en bewerken: bio, leeftijdscategorie, taal, reisstijl, interesses, beschikbaarheid, geslachtsvoorkeuren, geloofsvoorkeuren, cultuurvoorkeuren medereizigers)
-* S - Privacy-instellingen: wie ziet wat (bijv. alleen na acceptatie volledig profiel)
-* C - plug-in op de app om te kiezen welke insta foto’s gekoppeld worden aan je reis (met die kaart)
+M - Registreren / inloggen / uitloggen
+S - Wachtwoord vergeten  (job story: “wachtwoord/gegevens kwijt”)
+M Profiel aanmaken en bewerken: bio, leeftijdscategorie, taal, reisstijl, interesses, beschikbaarheid, geslachtsvoorkeuren, geloofsvoorkeuren, cultuurvoorkeuren medereizigers)
+S - Privacy-instellingen: wie ziet wat (bijv. alleen na acceptatie volledig profiel)
+C - plug-in op de app om te kiezen welke insta foto’s gekoppeld worden aan je reis (met die kaart)
 
 >Reizen (aanmaken, beheren, info)
-* M - Reis aanmaken (job story: “nieuwe reis aanmaken”)
-* S - Reis kunnen uploaden die al samengesteld was
-* C - Reis kunnen delen met familie of vrienden
-* M - gegevens kunnen invullen, zoals: land/regio, data (of periode), duur, type (1-op-1 of groep), max. personen, beschrijving, kostenindicatie, tags/interesses
-* M - Reisdetailpagina met alle info overzichtelijk (job story:  “meer info over reis”)
-* S - Reis bewerken / afmelden  (job story: “onverwachts niet meer kan, reis aanpassen”)
-* S - Reis opslaan (bookmark/favorieten) (job story: “reis kunnen opslaan”)
+M - Reis aanmaken (job story: “nieuwe reis aanmaken”)
+S - Reis kunnen uploaden die al samengesteld was
+C - Reis kunnen delen met familie of vrienden
+M - gegevens kunnen invullen, zoals: land/regio, data (of periode), duur, type (1-op-1 of groep), max. personen, beschrijving, kostenindicatie, tags/interesses
+M - Reisdetailpagina met alle info overzichtelijk (job story:  “meer info over reis”)
+S - Reis bewerken / afmelden  (job story: “onverwachts niet meer kan, reis aanpassen”)
+S - Reis opslaan (bookmark/favorieten) (job story: “reis kunnen opslaan”)
 
 >Feed & matching
-* M -direct nadat app bekeken is, beginnen met voorkeuren instellen ( vragenlijst landen, interesses, reisstijl) zodat feed meteen klopt
-* M - Feed met relevante reizen (reiziger koppelen aan reis overeenkomend met aangegeven interesses)
-* M - Matching op basis van voorkeuren (minimaal: land + periode, liefst ook interesses/budget/reisstijl)
-* S - sorteren op: meest relevant, nieuw, binnenkort, matchscore
-* C - kunnen zoeken op locatie naar de dichtstbijzijnde medereiziger (eenzaam ):)
-* C - matchen met een local / een reiziger die de taal spreekt van het desbetreffende land 
+M -direct nadat app bekeken is, beginnen met voorkeuren instellen ( vragenlijst landen, interesses, reisstijl) zodat feed meteen klopt
+M - Feed met relevante reizen (reiziger koppelen aan reis overeenkomend met aangegeven interesses)
+M - Matching op basis van voorkeuren (minimaal: land + periode, liefst ook interesses/budget/reisstijl)
+S - sorteren op: meest relevant, nieuw, binnenkort, matchscore
+C - kunnen zoeken op locatie naar de dichtstbijzijnde medereiziger (eenzaam ):)
+C - matchen met een local / een reiziger die de taal spreekt van het desbetreffende land 
 
 >Aanmelden & acceptatie (maker bepaalt)
-* M  - Aanmeldknop om te kiezen voor een reis + korte motivatie/intro bericht (job story: “ik wil mij inschrijven”)
-* M - Aanvragenlijst voor de maker: wordt verwerkt/geaccepteerd/afgewezen + aantal plekken over (job story: “zien hoeveel personen mee willen”)
-* S - Deelnemersbeheer: verwijderen (met reden optioneel), reis sluiten als het vol zit 
+M  - Aanmeldknop om te kiezen voor een reis + korte motivatie/intro bericht (job story: “ik wil mij inschrijven”)
+M - Aanvragenlijst voor de maker: wordt verwerkt/geaccepteerd/afgewezen + aantal plekken over (job story: “zien hoeveel personen mee willen”)
+S - Deelnemersbeheer: verwijderen (met reden optioneel), reis sluiten als het vol zit 
 
 >Communicatie & vragen
-* C - beheerder kan algemene berichten aanmaken. Deelnemers kunnen duim omhoog of omlaag doen
-* C - socials kunnen door de beheerder gekoppeld worden aan de reis.
+C - beheerder kan algemene berichten aanmaken. Deelnemers kunnen duim omhoog of omlaag doen
+C - socials kunnen door de beheerder gekoppeld worden aan de reis.
 
->Meldingen (notificaties)S
-* Push/in-app notificaties voor:
-* nieuwe aanmelding op je reis (job story: “melding krijgen als iemand inschrijft”)
-* acceptatie/weigering van je aanmelding
-* beheerdersbericht
-* updates aan reis (datum/omschrijving gewijzigd) (job story: “info veranderd, ik wil update”)
+>Meldingen (notificaties)
+S - Push/in-app notificaties voor:
+C - Nieuwe aanmelding op je reis (job story: “melding krijgen als iemand inschrijft”)
+S - Acceptatie/weigering van je aanmelding
+C - Beheerdersbericht
+S - Updates aan reis (datum/omschrijving gewijzigd) (job story: “info veranderd, ik wil update”)
 
 >Veiligheid & vertrouwen
-* S - eerdere ervaringen en beoordelingen van andere reizigers m.b.t. de beheerder
-* S - Rapporteren / blokkeren van gebruikers
-* W -  tweestapsverificatie
-* C - Community regels + “safety tips” bij eerste match
+S - eerdere ervaringen en beoordelingen van andere reizigers m.b.t. de beheerder
+S - Rapporteren / blokkeren van gebruikers
+W -  tweestapsverificatie
+C - Community regels + “safety tips” bij eerste match
 
 >Extra's
-* S -Zoekbalk waaemee je kan zoeken op land/keyword
+S -Zoekbalk waaemee je kan zoeken op land/keyword
 
 
 
