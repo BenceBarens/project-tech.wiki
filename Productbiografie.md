@@ -132,7 +132,7 @@ Om een idee te krijgen met hoe onze website in elkaar gaat zitten en hoeveel pag
 
 
 ## Flow V2
-<img width="1920" height="1080" alt="Slide 16_9 - 1" src="https://github.com/user-attachments/assets/2b920a1a-75d3-4a04-b96f-e460192674d3" />
+<img width="auto" height="380" alt="Slide 16_9 - 1" src="https://github.com/user-attachments/assets/2b920a1a-75d3-4a04-b96f-e460192674d3" />
 
 
 ## Ontwerpen & testjes
