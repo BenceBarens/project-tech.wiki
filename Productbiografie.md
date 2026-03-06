@@ -177,4 +177,9 @@ Met behulp van filter vragen kunnen mensen hun zoekresultaten van een reis speci
 
 <table>
   <tr>
-    <td></td>
+    <td><img src="https://github.com/user-attachments/assets/5beb1d94-053e-4b5d-aa8b-58c0afcf303c" /><br>Home (feed)</td>
+    <td><img src="https://github.com/user-attachments/assets/9ca11006-8e32-4d2e-8dbc-8f3f6e6fd289" /><br>Detail pagina</td>
+    <td><img src="https://github.com/user-attachments/assets/1ee242fc-fa25-4835-9cc0-6a65cd4219fa" /><br>Opgeslagen reizen</td>
+  </tr>
+</table>
+
