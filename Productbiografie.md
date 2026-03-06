@@ -1,7 +1,7 @@
 ## Brainstormen
-> Om tot een concept te komen hebben we allemaal zelf onze ideeën opgeschreven op sticky notes. Onze voorkeur ging eigenlijk al gelijk naar een soort dier adopteer matching app. Totdat we in de les te horen kregen dat dit al heel vaak gedaan is door voorgaande studenten. We hebben er daarom voor gekozen om iets anders te kiezen in hoop om misschien nog enigsinds origineel over te komen.
+Om tot een concept te komen hebben we allemaal zelf onze ideeën opgeschreven op sticky notes. Onze voorkeur ging eigenlijk al gelijk naar een soort dier adopteer matching app. Totdat we in de les te horen kregen dat dit al heel vaak gedaan is door voorgaande studenten. We hebben er daarom voor gekozen om iets anders te kiezen in hoop om misschien nog enigsinds origineel over te komen.
 
-> Na een flinke discussie kwamen we tot de conclusie om verder te werken aan het 'travel buddy' idee. Met dit idee kan een reiziger, die van plan is om op reis te gaan, of om een al samengestelde reis te delen met andere reizigers. Met dit idee hoef je dus niet meer alleen te reizen en heb je altijd een travel buddy!
+Na een flinke discussie kwamen we tot de conclusie om verder te werken aan het 'travel buddy' idee. Met dit idee kan een reiziger, die van plan is om op reis te gaan, of om een al samengestelde reis te delen met andere reizigers. Met dit idee hoef je dus niet meer alleen te reizen en heb je altijd een travel buddy!
 
 <img src="https://github.com/user-attachments/assets/6c0100b9-62e7-4a74-ad18-207e8e465e0c" width="400">
 <img src="https://github.com/user-attachments/assets/7d71dd3e-64d5-451d-a898-257ad1ff8a4d" alt="WhatsApp Image 2026-03-05 at 11 55 24 (3)" width="400">
@@ -14,7 +14,7 @@
 
 
 ## Concept V1
->Een reisapp genaamd TwoGo
+Een reisapp genaamd TwoGo
 
 ## Ons idee voor de app:)
 Ons concept bestaat uit een, voor nu,  mobiele website. Op deze website is het mogelijk om een reismaatje te vinden voor een reis die jij of iemand anders al heb aangemaakt / bedacht. 
@@ -132,8 +132,11 @@ Om een idee te krijgen met hoe onze website in elkaar gaat zitten en hoeveel pag
 
 ## Ontwerpen & testjes
 
+Loïs en Guillermo hebben gewerkt aan het inlog gedeelte en Bence en Joey hebben gewerkt aan de home pagina en wat hier omheen hangt.
+
 <h2>Joey</h2>
 
+<h3>Home pagina</h3>
 Voor de home pagina hebben we met ons groepje ook gelijk getest met welke fonts we voor de titels en subtitels willen gebruiken, vandaar dat er meerdere varianten in staan.
 
 <table>
@@ -142,6 +145,31 @@ Voor de home pagina hebben we met ons groepje ook gelijk getest met welke fonts 
     <td><img src="https://github.com/user-attachments/assets/a7ee462b-0316-4bfb-95d6-716c2e765098" /></td>
     <td><img src="https://github.com/user-attachments/assets/1d67dbf3-65f7-4386-baab-c59ab3509c6f" /></td>
     <td><img src="https://github.com/user-attachments/assets/afd51849-3263-461c-a938-7452238eb32b" /></td>
+  </tr>
+</table>
+
+<h3>Menu items</h3>
+Onderaan in mijn design heb ik een menu gemaakt voor een makkelijke navigatie voor de doelgroep. 
+
+<table>
+  <tr>
+    <td><img alt="Matching" src="https://github.com/user-attachments/assets/386a9a4c-cfc7-405b-b444-9ffbbf1f1740" /><br>Matching</td>
+    <td><img alt="Zoeken" src="https://github.com/user-attachments/assets/49fbcdbe-eea4-4c86-868e-33a781293f45" /><br>Zoeken</td>
+    <td><img alt="Favorieten" src="https://github.com/user-attachments/assets/619ce1be-5540-4012-b871-486cefdf34ce" /><br>Favorieten</td>
+    <td><img alt="Profiel" src="https://github.com/user-attachments/assets/740765f9-fc2e-4d18-972d-3101afdc52a3" /><br>Profiel</td>
+  </tr>
+</table>
+
+<h3>Menu items</h3>
+Met behulp van filter vragen kunnen mensen hun zoekresultaten van een reis specificeren. Dit moet nog verder uitgewerkt worden, maar het ontwerp blijft hetzelfde wat mij betreft.
+
+<table>
+  <tr>
+    <td><img alt="Reis aanmaken" src="https://github.com/user-attachments/assets/d61fb0ed-5650-4804-ada5-6d561da11257" />
+<br>Locatie zoeken</td>
+    <td><img alt="Reis aanmaken2" src="https://github.com/user-attachments/assets/e2cc1648-11c0-4061-9e8b-7e1ac8531875" /><br>Locatie zoeken variatie</td>
+    <td><img alt="Budget" src="https://github.com/user-attachments/assets/71af187a-7374-419c-800a-3bff7bbcd057" />
+<br>Prijs selecteren</td>
   </tr>
 </table>
 
