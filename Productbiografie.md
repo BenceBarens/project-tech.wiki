@@ -1,6 +1,6 @@
 ## Brainstormen
 
-<h2>Sticky notes</h2>
+<h3>Sticky notes</h3>
 Om tot een concept te komen hebben we allemaal zelf onze ideeën opgeschreven op sticky notes. Onze voorkeur ging eigenlijk al gelijk naar een soort dier adopteer matching app. Totdat we in de les te horen kregen dat dit al heel vaak gedaan is door voorgaande studenten. We hebben er daarom voor gekozen om iets anders te kiezen in hoop om misschien nog enigsinds origineel over te komen.
 
 Na een flinke discussie kwamen we tot de conclusie om verder te werken aan het 'travel buddy' idee. Met dit idee kan een reiziger, die van plan is om op reis te gaan, of om een al samengestelde reis te delen met andere reizigers. Met dit idee hoef je dus niet meer alleen te reizen en heb je altijd een travel buddy!
@@ -14,7 +14,7 @@ Na een flinke discussie kwamen we tot de conclusie om verder te werken aan het '
 
 <img src="https://github.com/user-attachments/assets/771722b9-2f9f-4fb0-94a2-7bf29c00cd76" alt="WhatsApp Image 2026-03-05 at 11 55 24" width="400">
 
-<h2>Moodboards</h2>
+<h3>Moodboards</h3>
 Iedereen heeft een eigen variant van een moodboard gemaakt om na te gaan wat voor stijl we voor ons zien en dit te kunnen samenvoegen. 
 
 <table> 
