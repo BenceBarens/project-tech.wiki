@@ -160,7 +160,7 @@ Onderaan in mijn design heb ik een menu gemaakt voor een makkelijke navigatie vo
   </tr>
 </table>
 
-<h3>Menu items</h3>
+<h3>Vragenlijst</h3>
 Met behulp van filter vragen kunnen mensen hun zoekresultaten van een reis specificeren. Dit moet nog verder uitgewerkt worden, maar het ontwerp blijft hetzelfde wat mij betreft.
 
 <table>
@@ -173,3 +173,8 @@ Met behulp van filter vragen kunnen mensen hun zoekresultaten van een reis speci
   </tr>
 </table>
 
+<h2>Bence</h2>
+
+<table>
+  <tr>
+    <td></td>
