@@ -256,6 +256,22 @@ Met behulp van filter vragen kunnen mensen hun zoekresultaten van een reis speci
 </tr>
 </table>
 
+## Planning: wie gaat wat doen?
+<h2>Guillermo</h2>
+Registreren/inloggen/uitloggen
+Profiel aanmaken en bewerken
+
+<h2>Bence</h2>
+
+
+<h2>Loïs</h2>
+Matching
+
+<h2>Joey</h2>
+Reis aanmaken
+Gegevens van de reis in kunnen vullen (detail pagina als invul veld)
+
+
 ## Linters
 
 EJS:
