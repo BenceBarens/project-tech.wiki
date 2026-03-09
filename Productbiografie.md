@@ -126,7 +126,17 @@ Veiligheid & vertrouwen
 Extra's
 * S - Zoekbalk waaemee je kan zoeken op land/keyword
 
-
+<h3>MUST HAVE<h/3>
+* M - Registreren / inloggen / uitloggen
+* M Profiel aanmaken en bewerken: bio, leeftijdscategorie, taal, reisstijl, interesses, beschikbaarheid, geslachtsvoorkeuren, geloofsvoorkeuren, cultuurvoorkeuren medereizigers)
+* M - Reis aanmaken (job story: “nieuwe reis aanmaken”)
+* M - gegevens kunnen invullen, zoals: land/regio, data (of periode), duur, type (1-op-1 of groep), max. personen, beschrijving, kostenindicatie, tags/interesses
+* M - Reisdetailpagina met alle info overzichtelijk (job story:  “meer info over reis”)
+* M -direct nadat app bekeken is, beginnen met voorkeuren instellen ( vragenlijst landen, interesses, reisstijl) zodat feed meteen klopt
+* M - Feed met relevante reizen (reiziger koppelen aan reis overeenkomend met aangegeven interesses)
+* M - Matching op basis van voorkeuren (minimaal: land + periode, liefst ook interesses/budget/reisstijl)
+* M  - Aanmeldknop om te kiezen voor een reis + korte motivatie/intro bericht (job story: “ik wil mij inschrijven”)
+* M - Aanvragenlijst voor de maker: wordt verwerkt/geaccepteerd/afgewezen + aantal plekken over (job story: “zien hoeveel personen mee willen”)
 
 ## API's
 We hebben de volgende API's gevonden:
