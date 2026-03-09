@@ -274,6 +274,7 @@ Gegevens van de reis in kunnen vullen (detail pagina als invul veld)
 
 ## Persona's
 
+Als wij straks filter vragen gaan maken voor de gebruiker kan hij ingedeeld worden in de volgende persona's:
 <img width="400" height="auto" alt="Persona 1" src="https://github.com/user-attachments/assets/5d92bef6-e385-49ca-9853-6b25389e8668" />
 <img width="400" height="auto" alt="Persona 2" src="https://github.com/user-attachments/assets/31cd069b-a41e-4fd0-a8b9-15ab30f4e965" />
 <img width="400" height="auto" alt="Persona 3" src="https://github.com/user-attachments/assets/77d2dcf6-1da2-4325-b196-19f2e696eccb" />
