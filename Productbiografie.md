@@ -126,7 +126,7 @@ Veiligheid & vertrouwen
 Extra's
 * S - Zoekbalk waaemee je kan zoeken op land/keyword
 
-<h3>MUST HAVE<h/3>
+<h3>MUST HAVE</h3>
 * M - Registreren / inloggen / uitloggen
 * M Profiel aanmaken en bewerken: bio, leeftijdscategorie, taal, reisstijl, interesses, beschikbaarheid, geslachtsvoorkeuren, geloofsvoorkeuren, cultuurvoorkeuren medereizigers)
 * M - Reis aanmaken (job story: “nieuwe reis aanmaken”)
