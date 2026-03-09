@@ -272,7 +272,20 @@ Reis aanmaken
 Gegevens van de reis in kunnen vullen (detail pagina als invul veld)
 
 
-## Linters
+## Persona's
 
-EJS:
-const ejsLint = require('ejs-lint');
+<table>
+<tr>
+<td><img width="553" height="326" alt="Persona 1" src="https://github.com/user-attachments/assets/5d92bef6-e385-49ca-9853-6b25389e8668" /></td>
+<td><img width="553" height="326" alt="Persona 2" src="https://github.com/user-attachments/assets/31cd069b-a41e-4fd0-a8b9-15ab30f4e965" />
+</td>
+
+</tr>
+</table>
+
+<img width="553" height="326" alt="Persona 3" src="https://github.com/user-attachments/assets/77d2dcf6-1da2-4325-b196-19f2e696eccb" />
+<img width="553" height="326" alt="Persona 4" src="https://github.com/user-attachments/assets/09aac3d3-905f-4e52-a2dc-e9449129f502" />
+<img width="553" height="326" alt="Persona 5" src="https://github.com/user-attachments/assets/819359ef-5ed4-41b1-b501-d75b8533c0df" />
+<img width="553" height="326" alt="Persona 6" src="https://github.com/user-attachments/assets/41d175d5-e40e-4b5c-a31c-39352b09c216" />
+<img width="553" height="326" alt="Persona 7" src="https://github.com/user-attachments/assets/42a852b1-b50b-42ab-b5d1-844c4e8611ef" />
+<img width="553" height="326" alt="Persona 8" src="https://github.com/user-attachments/assets/d0532a7d-3701-43e4-aef3-4b97f9ce1ea7" />
