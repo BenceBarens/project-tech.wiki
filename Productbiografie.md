@@ -246,3 +246,7 @@ Met behulp van filter vragen kunnen mensen hun zoekresultaten van een reis speci
 </tr>
 </table>
 
+## Linters
+
+EJS:
+const ejsLint = require('ejs-lint');
