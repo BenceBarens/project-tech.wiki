@@ -283,3 +283,139 @@ Als wij straks filter vragen gaan maken voor de gebruiker kan hij ingedeeld word
 <img width="400" height="auto" alt="Persona 6" src="https://github.com/user-attachments/assets/41d175d5-e40e-4b5c-a31c-39352b09c216" />
 <img width="400" height="auto" alt="Persona 7" src="https://github.com/user-attachments/assets/42a852b1-b50b-42ab-b5d1-844c4e8611ef" />
 <img width="400" height="auto" alt="Persona 8" src="https://github.com/user-attachments/assets/d0532a7d-3701-43e4-aef3-4b97f9ce1ea7" />
+
+
+
+## Deskresearch
+> Inzicht in doelgroep & einddoel
+
+Onze app draait om 5 kernmomenten:
+Het aanbod aan reizen bekijken / mogelijkheden hierin ontdekken
+Matchen met een reis verbonden aan een persoon of een groep personen
+Inschrijven voor een reis naar keuze/ vragen beantwoorden om die keuze te personaliseren 
+Profiel & community (gebruikersinfo, volgers, foto’s, etc.)
+zelf een reis aanmaken en beheerder worden 
+
+Om inzicht te krijgen in hoe deze kernmomenten het beste weergeven kunnen worden in de app, willen we verheldering in de volgende aspecten:
+* motivatie om te reizen
+* ervaringen met solo reizen
+* vertrouwen in onbekenden
+* praktische zaken (kosten delen, planning)
+* behoeften bij het vinden van reispartners
+
+De belangrijkste punten die wij willen achterhalen:
+* Begrijpen wie de gebruiker is
+* Wat zijn de behoeften die de doelgroep met zich mee brengt?
+* Reiservaring achterhalen  Wat doet de doelgroep nu al? Hoe plannen ze reizen?
+* Solo reizen & problemen  Waar loopt de doelgroep normaal gesproken tegenaan?
+* Matching concept  Hoe denkt de doelgroep over dit idee?
+* Concept feedback  Wat verwacht de doelgroep van onze app?
+
+Het doel wat wij hier uiteindelijk mee willen bereiken is om rekening te houden met verwachtingen, de gebruiker in gewenste behoeften te voorzien en voorkomende problemen zoveel mogelijk te verhelpen.
+
+> Desk Research: Solo Travellers
+
+Solo reizen is de afgelopen jaren steeds populairder geworden. Vooral onder de jongere generaties. Uit verschillende reisrapporten blijkt dat een groot deel van deze doelgroep interesse heeft in solo reizen vanwege de vrijheid en flexibiliteit die het met zich meebrengt (Forbes, 2024). Daarnaast zorgt solo reizen voor een groei binnen de reisindustrie, waarbij een groot percentage van de wereldwijde reisboekingen afkomstig is van individuele reizigers (Condor Ferries, 2024).
+
+Onderzoek toont aan dat veel reizigers solo reizen zien als een kans voor persoonlijke ontwikkeling en het opdoen van nieuwe ervaringen (Mehmetoglu et al., 2020). Ondanks dat betekent het niet dat deze reizigers altijd alleen willen blijven tijdens hun reis. Uit een rapport van Hostelworld blijkt dat meer dan de helft van de solo reizigers het belangrijk vindt om nieuwe mensen te ontmoeten tijdens hun reis (Hostelworld, 2023).
+
+Er zijn ook verschillende uitdagingen verbonden aan solo reizen. Veiligheid is een belangrijke zorg voor veel reizigers wanneer zij alleen reizen en dit kan sommige mensen van een solo reis weerhouden. (Ken Research, 2023). Daarnaast kunnen kosten een rol spelen, omdat solo reizigers transport vaak niet kunnen delen met anderen.
+
+De groeiende interesse in solo reizen en de behoefte aan sociale contacten tijdens de reis, bieden kansen voor digitale oplossingen. Een app die reizigers helpt om reisgenoten te vinden of aan te sluiten bij bestaande reizen kan inspelen op meerdere behoeften van solo reizigers, zoals het ontmoeten van nieuwe mensen, het vergroten van veiligheid en het delen van de reiskosten. Hieruit kunnen wij opmaken dat het concept van een travel-matching app goed op deze belangstelling aansluit.
+
+
+mogelijkheden waarop we in zouden kunnen spelen naast sociaal contact (bijvoorbeeld in onze korte vragenlijst voor het matchingsproces):
+
+* Veiligheid (volgens Hostelworld is 60% van de solo reizigers vrouw)
+* reviews, verblijf van hetzelfde geslacht.
+* Meest gewenste landen (volgens Hostelworld Japan, Spanje en Italië)
+* Type ervaring (avontuur, culinair, cultuur, festivals, zelfontwikkeling)
+* Subgroepen afhankelijk van leeftijd, gender, activiteiten en budget
+
+<img width="896" height="690" alt="Scherm­afbeelding 2026-03-12 om 14 58 57" src="https://github.com/user-attachments/assets/f6a5e87b-1a06-42ae-9d1a-d800c6ad435f" />
+
+> Segmenting solo travellers
+* bron: https://www.cbi.eu/market-information/tourism/solo-tourism-0/market-potential
+
+## Bronnen voor de deskresearch
+* Forbes. (2024, November 27). Travel trends report: Solo travel continues to grow. https://www.forbes.com/sites/angelinavillaclarke/2024/11/27/travel-trends-report-2025-solo-travel/
+
+* Condor Ferries. (2024). Solo travel statistics: Facts & trends on travelling alone. https://www.condorferries.co.uk/solo-travel-statistics
+
+* Mehmetoglu, M., Dann, G., & Larsen, S. (2020). What motivates and hinders people from travelling alone? A study of solo and non-solo travellers. ResearchGate. https://www.researchgate.net/publication/346452536
+* Hostelworld Group. (2023). The state of solo travel report. 
+https://www.hostelworld.com/state-of-solo-travel
+* Ken Research. (2023). Global solo travel market outlook.
+ https://www.kenresearch.com/global-solo-travel-market
+* CBI – Centre for the Promotion of Imports from developing countries. (2023). The European market potential for solo tourism.
+ https://www.cbi.eu/market-information/tourism/solo-tourism-0/market-potential
+
+## Interviewvragen voor onze app
+> 1. Achtergrond van de gebruiker
+* Hoe vaak reis je ongeveer per jaar?
+* Reis je meestal alleen of met anderen?
+* Wat voor soort reizen maak je meestal? (bijv. citytrip, backpacken, groepsreis)
+* Hoe plan je normaal gesproken je reizen?
+Doel: achterhalen of iemand überhaupt in de doelgroep zit
+
+> 2. Ervaring met solo reizen (indien van toepassing is dat iemand solo reist)
+* Wat vind je het leukste aan solo reizen?
+* Wat vind je lastig aan solo reizen?
+* Heb je ooit tijdens een reis nieuwe mensen leren kennen om dingen samen te doen?
+Doel: ontdekken waar de doelgroep nu tegenaan loopt
+
+> 3. Reizen met onbekenden
+* Zou je openstaan om met onbekenden te reizen?
+* Wat zou je nodig hebben om je daar comfortabel bij te voelen?
+* Wat zijn mogelijke zorgen bij reizen met iemand die je niet kent?
+* Zou je liever:
+aansluiten bij een bestaande reisgroep
+of één persoon zoeken om samen een reis te plannen?
+En waarom?
+Doel: achterhalen waar meer interesse ligt
+
+> 4. Kosten en praktische zaken
+* Als je kosten kan delen met iemand of meerdere mensen, welke kosten zou je willen delen? (bijv. accommodatie, vervoer)
+* Waar zie je eventuele obstakels wanneer je reiskosten met (een) onbekende(n) zou moeten delen?
+Doel: achterhalen hoe kosten praktisch gezien verdeeld kunnen worden
+
+> 5. Matching & app concept
+* Welke informatie zou je willen zien van iemand voordat je besluit samen te reizen?
+* Wat zou een reden zijn om iemand niet te matchen?
+* Wat voor info zou je overtuigen om iemand juist wel te matchen?
+Doel:  Te weten komen wat voor informatie gewenst is
+
+> 6. Profiel & vertrouwen
+* Wat zou er op een profiel moeten staan om iemand te vertrouwen?
+* Zou je reviews of beoordelingen van andere reizigers belangrijk vinden?
+* Zou je liever contact kunnen leggen voordat je een reis plant?
+Doel: veiligheid optimaliseren
+
+> 7. Features uit jullie flow
+* Zou je liever eerst de reis willen zien of eerst willen zien wat voor soort mensen meegaan? (denk aan leeftijd, interesses etc.)
+* Zou je het fijn vinden om vragen te beantwoorden zodat een app betere matches maakt?
+* Hoeveel vragen zou je acceptabel vinden nog voordat je een match krijgt?
+Doel: de flow op interesses van de gebruiker baseren
+
+> 8. Afsluitende vragen
+* Gebruik je momenteel apps om reisgenoten te vinden?
+* Wat zou een reden zijn om zo’n app wel of niet te gebruiken?
+* Wat mis je in bestaande reisapps?
+* Kun je me kort uitleggen hoe je je laatste reis hebt gepland? (Welke functies waren hierbij fijn? Wat frustreerde je?)
+
+## Bevindingen interview
+> Interview nr. 1  
+* Naam:  
+* Leeftijd:  
+* Type reiziger:
+
+> Interview nr. 2  
+* Naam:  
+* Leeftijd:  
+* Type reiziger:
+
+> Interview nr. 3  
+* Naam:  
+* Leeftijd:  
+* Type reiziger:
+ 
