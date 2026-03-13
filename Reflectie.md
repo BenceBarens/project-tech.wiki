@@ -20,9 +20,10 @@
 
 ### Feedbackvragen
 * Heb ik genoeg initiatief getoond?
+* Heb ik voldoende gecommuniceerd? Had mijn communicatie op enig vlak beter of completer kunnen zijn?
 
 ### Hulpvragen
--
+* Hoe kunnen wij Loïs, of in te toekomst andere afwezigen, het best op de hoogte houden?
 
 # Guillermo
 ### Ontwerpproces
@@ -39,6 +40,8 @@
 * Hoe kun je een mooie manier bedenken voor het koppelen van de persoonlijke sociale?
 
 # Loïs
+_Wegens ziekte afwezig._
+<!--
 ### Ontwerpproces
 * -
 
@@ -47,3 +50,4 @@
 
 ### Hulpvragen
 * -
+--!>
