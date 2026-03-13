@@ -2,13 +2,18 @@
 ## Joey
 ### Ontwerpproces
 * Neem ik jullie genoeg mee in mijn ontwerpproces?
-* Leg ik mijn onderbouwingen en ontwerpkeuzes goed genoeg uit?
+- Ja en nee. Dit hebben we samen besproken met wat we willen gaan ontwerpen.
+* Leg ik mijn onderbouwingen en ontwerpkeuzes goed genoeg uit? -
 * Wat sprak je het meest aan aan mijn ontwerpen en welk onderdeel het minst?
+- De kleur werkte erg goed, uiteindelijk niet gebruikt, maar het werkte goed. 
 * Is er nog ruimte voor verbetering?
+- Functies moeten kloppen. Hoe werkt de app en hoe ziet de gebruiker dit. Hoe werkt de functie en hoe voert de gebruiker dit uit.
 
 ### Feedbackvragen
 * Communiceer ik goed genoeg binnen het team? Waar kan ik op verbeteren?
+- Ja, dit gaat goed! 
 * Zijn jullie tevreden hoe ik dingen binnen het project aanpak? Bijv. kan ik goed zien waar de prioriteit ligt binnen het project (wat moet er eerst gedaan worden, en wat daarna?).
+- Ik heb alles af voor de deadlines die we stellen. Jij bent wel de degene die iedereen pusht om alles af te krijgen.
 
 ### Hulpvragen
 * ???
@@ -51,3 +56,5 @@ _Wegens ziekte afwezig._
 ### Hulpvragen
 * -
 --!>
+
+### Algemene feedback: als er iemand afwezig is, moeten we diegene beter op de hoogte houden.
