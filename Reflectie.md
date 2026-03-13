@@ -15,10 +15,11 @@
 
 ## Bence
 ### Ontwerpproces
-* -
+* In hoeverre heb ik genoeg open gestaan voor nieuwe inbreng?
+* Waar in het ontwerpproces had ik meer moeten inbrengen?
 
 ### Feedbackvragen
-* -
+* Heb ik genoeg initiatief getoond?
 
 ### Hulpvragen
 -
