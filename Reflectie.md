@@ -38,16 +38,23 @@
 # Guillermo
 ### Ontwerpproces
 * In hoeverre vind je de stappen die ik heb gezet logisch terug te zien in het resultaat?
+> Lastig te bepalen aangezien de stijl veranderd is. Ten opzichte van de loft naar de mefi zijn grote veranderingen gedaan, maar is wel een logisch proces. Mefi is meer nagedacht, en voor de rest geen aanmerkingen.
 * Wat in het proces kan nog verbeterd worden waardoor het resultaat mooier word?
+> Je kan altijd als je twijfelt je keuzes voorleggen, in ieder geval wat meer.
 * Verantwoord ik mijn keuzes genoeg naar jullie toe?
+> Nee, maar we vragen er ook n iet naar, is een beetje dubbel. We zijn voornamelijk individueel doorgegaan. 
 
 ### Feedbackvragen
 * Nam ik genoeg initiatief, of wachtte ik teveel af?
+> Genoeg iniatief. Als we de les hebben gehad iets meer in mijn eigen. 
 * Welk onderdeel qua samenwerking kan ik nog verbeteren?
+> Af en toe te stil moet meer mijn mening te geven
 
 
 ### Hulpvragen
 * Hoe kun je een mooie manier bedenken voor het koppelen van de persoonlijke sociale?
+> Hoeft misschien niet eens bij het registreren. Is een could have.
+
 
 # Loïs
 _Wegens ziekte afwezig._
