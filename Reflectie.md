@@ -25,13 +25,17 @@
 
 # Guillermo
 ### Ontwerpproces
-* -
+* In hoeverre vind je de stappen die ik heb gezet logisch terug te zien in het resultaat?
+* Wat in het proces kan nog verbeterd worden waardoor het resultaat mooier word?
+* Verantwoord ik mijn keuzes genoeg naar jullie toe?
 
 ### Feedbackvragen
-* -
+* Nam ik genoeg initiatief, of wachtte ik teveel af?
+* Welk onderdeel qua samenwerking kan ik nog verbeteren?
+
 
 ### Hulpvragen
-* -
+* Hoe kun je een mooie manier bedenken voor het koppelen van de persoonlijke sociale?
 
 # Loïs
 ### Ontwerpproces
