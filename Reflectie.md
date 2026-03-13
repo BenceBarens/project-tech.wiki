@@ -21,7 +21,7 @@
 * -
 
 ### Hulpvragen
-* -
+-
 
 # Guillermo
 ### Ontwerpproces
