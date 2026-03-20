@@ -58,7 +58,7 @@
 
 ## Loïs
 _Wegens ziekte afwezig._
-<!--
+
 ### Ontwerpproces
 * -
 
@@ -67,7 +67,7 @@ _Wegens ziekte afwezig._
 
 ### Hulpvragen
 * -
---!>
+
 
 # Feedbackles week 6
 ## Joey
