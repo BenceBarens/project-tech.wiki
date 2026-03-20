@@ -70,3 +70,44 @@ _Wegens ziekte afwezig._
 --!>
 
 # Feedbackles week 6
+## Joey
+### Ontwerpproces
+* Neem ik te snel beslissingen?
+* Neem ik jullie genoeg mee in mijn beslissingen?
+
+### Feedbackvragen
+* Voelen jullie de ruimte om 'nee' tegen mij te zeggen als ik een richting voorstel neerleg?
+* Wat is iets dat iedereen in het team over mijn werkwijze ziet, behalve ik?
+
+### Hulpvragen
+* Wanneer ik om hulp vraag, is het dan duidelijk wat ik precies bedoel of is mijn vraag te vaag?
+
+## Bence
+### Ontwerpproces
+* 
+
+### Feedbackvragen
+*
+
+### Hulpvragen
+*
+
+## Guillermo
+### Ontwerpproces
+* 
+
+### Feedbackvragen
+*
+
+### Hulpvragen
+*
+
+## Loïs
+### Ontwerpproces
+* 
+
+### Feedbackvragen
+*
+
+### Hulpvragen
+*
