@@ -104,10 +104,11 @@ _Wegens ziekte afwezig._
 
 ## Loïs
 ### Ontwerpproces
-* 
+* Tot in hoeverre kan ik naast mijn eigen werk bijdrage leveren om jullie de goede richting op te helpen?
 
 ### Feedbackvragen
-*
+* Als er iets is wat zou kunnen veranderen aan mijn bijdrage in de samenwerking, wat zou dit zijn? 
+* Neem ik genoeg eigen initiatief? 
 
 ### Hulpvragen
-*
+* Zouden we vaker momenten voor werkevaluatie kunnen nemen om te zien of alles nog op 1 lijn ligt?
