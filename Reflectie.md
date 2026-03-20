@@ -84,13 +84,13 @@ _Wegens ziekte afwezig._
 
 ## Bence
 ### Ontwerpproces
-* 
+* Heb ik jullie genoeg meegenomen in waar ik mee bezig ben geweest de afgelopen week?
 
 ### Feedbackvragen
-*
+* Heb ik voldoende gecommuniceerd? Had mijn communicatie op enig vlak beter of completer kunnen zijn?
 
 ### Hulpvragen
-*
+* Hoe denken jullie over de huidige planning en tijdlijn? Is dit nog realistisch?
 
 ## Guillermo
 ### Ontwerpproces
