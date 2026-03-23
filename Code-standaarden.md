@@ -17,7 +17,7 @@ Bij het geven van commentaar houden wij met het volgende rekening:
 **CSS**
 > ```
 > /*****************************/
-> <* Titel van sectie *>
+> /* Titel van sectie */
 > /*****************************/
 > ```
 
