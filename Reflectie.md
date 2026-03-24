@@ -59,42 +59,41 @@
 ## Loïs
 _Wegens ziekte afwezig._
 
-### Ontwerpproces
-* -
-
-### Feedbackvragen
-* -
-
-### Hulpvragen
-* -
-
 
 # Feedbackles week 6
 ## Joey
 ### Ontwerpproces
 * Neem ik te snel beslissingen?
+> Soms wel, maar dat houdt de vaart er ook goed in. Zolang we de onderbouwing maar blijven checken is het prima.
 * Neem ik jullie genoeg mee in mijn beslissingen?
+> Ja, je deelt veel, maar soms gaat het zo snel dat we even moeten aanhaken om het proces volledig te begrijpen.
 
 ### Feedbackvragen
 * Voelen jullie de ruimte om 'nee' tegen mij te zeggen als ik een richting voorstel neerleg?
+> Ja, die ruimte is er zeker. We zijn eerlijk naar elkaar toe als een ontwerp of richting niet helemaal werkt voor het project.
 * Wat is iets dat iedereen in het team over mijn werkwijze ziet, behalve ik?
+> Dat je heel erg de motor van de groep bent die de deadlines bewaakt. Je pusht mij en de rest om alles op tijd af te krijgen.
 
 ### Hulpvragen
 * Wanneer ik om hulp vraag, is het dan duidelijk wat ik precies bedoel of is mijn vraag te vaag?
+> Meestal is het duidelijk. Als het te vlot gaat vragen we wel om verduidelijking, maar je weet goed aan te geven waar de knelpunten zitten.
 
 ## Bence
 ### Ontwerpproces
 * Heb ik jullie genoeg meegenomen in waar ik mee bezig ben geweest de afgelopen week?
+> Ja, dit gaat steeds beter. De communicatie over de voortgang is helder en we weten wat je doet.
 
 ### Feedbackvragen
 * Heb ik voldoende gecommuniceerd? Had mijn communicatie op enig vlak beter of completer kunnen zijn?
+> Ja, dit was voldoende. Geen verdere verbeterpunten voor deze week.
 
 ### Hulpvragen
 * Hoe denken jullie over de huidige planning en tijdlijn? Is dit nog realistisch?
+> Het is krap, maar als we deze focus vasthouden is het haalbaar. We moeten wel kritisch blijven op de prioriteiten.
 
 ## Guillermo
 ### Ontwerpproces
-* 
+* 
 
 ### Feedbackvragen
 *
@@ -105,11 +104,16 @@ _Wegens ziekte afwezig._
 ## Loïs
 ### Ontwerpproces
 * is de route die ik nu probeer af te leggen juist voor bijdrage aan het team?
+> Ja, het sluit aan bij wat we nu nodig hebben voor de voortgang. Goed dat je na je afwezigheid direct deze richting hebt gepakt.
 
 ### Feedbackvragen
-* Als er iets is wat zou kunnen veranderen aan mijn bijdrage in de samenwerking, wat zou dit zijn? 
-* Neem ik genoeg eigen initiatief? 
+* Als er iets is wat zou kunnen veranderen aan mijn bijdrage in de samenwerking, wat zou dit zijn? 
+> Eigenlijk niet veel, behalve dat we goed moeten blijven afstemmen zodat de aansluiting met de rest van het werk vloeiend blijft.
+* Neem ik genoeg eigen initiatief? 
+> Ja, je pakt zelfstandig taken op en dat helpt mij en het team enorm om de vaart erin te houden.
 * Tot in hoeverre kan ik naast mijn eigen werk bijdrage leveren om jullie de goede richting op te helpen?
+> Door kritisch mee te kijken naar de grote beslissingen. Je frisse blik helpt om te zien of we nog op het juiste pad zitten.
 
 ### Hulpvragen
 * Zouden we vaker momenten voor werkevaluatie kunnen nemen om te zien of alles nog op 1 lijn ligt?
+> Dat is een goed idee. Laten we proberen vaker korte check-ins te doen in plaats van alleen tijdens de feedbacklessen.
