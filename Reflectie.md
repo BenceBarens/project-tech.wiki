@@ -92,14 +92,7 @@ _Wegens ziekte afwezig._
 > Het is krap, maar als we deze focus vasthouden is het haalbaar. We moeten wel kritisch blijven op de prioriteiten.
 
 ## Guillermo
-### Ontwerpproces
-* 
-
-### Feedbackvragen
-*
-
-### Hulpvragen
-*
+Afwezig
 
 ## Loïs
 ### Ontwerpproces
@@ -117,3 +110,50 @@ _Wegens ziekte afwezig._
 ### Hulpvragen
 * Zouden we vaker momenten voor werkevaluatie kunnen nemen om te zien of alles nog op 1 lijn ligt?
 > Dat is een goed idee. Laten we proberen vaker korte check-ins te doen in plaats van alleen tijdens de feedbacklessen.
+
+
+# Feedbackles week 7
+## Joey
+### Ontwerpproces
+* 
+
+### Feedbackvragen
+* 
+
+### Hulpvragen
+* 
+
+## Bence
+### Ontwerpproces
+* 
+
+### Feedbackvragen
+* 
+
+### Hulpvragen
+* 
+
+## Guillermo
+### Ontwerpproces
+* Zijn er nog dingen die er missen op de inlog en/of registrerenpagina?
+>
+
+### Feedbackvragen
+* Toon ik genoeg initiatief?
+>
+
+* Zijn er dingen waar jullie je aan irriteren in mijn manier van werken?
+>
+
+### Hulpvragen
+* -
+
+## Loïs
+### Ontwerpproces
+* 
+
+### Feedbackvragen
+* 
+
+### Hulpvragen
+* 
