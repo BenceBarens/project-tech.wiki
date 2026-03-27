@@ -115,7 +115,7 @@ Afwezig
 # Feedbackles week 7
 ## Joey
 ### Ontwerpproces
-* 
+* Op of aanmerkingen op mijn code? Heb ik iets over het hoofd gezien? Werkt iets niet zoals het zou moeten doen?
 
 ### Feedbackvragen
 * 
