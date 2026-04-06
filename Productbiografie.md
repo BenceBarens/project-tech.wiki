@@ -1,3 +1,7 @@
+## Taakverdeling
+We houden dagelijks onze taakverdeling bij met behulp van Trello:
+https://trello.com/invite/b/69c150b00030ffdf44a23aaa/ATTI764438e3ab47ccf0807bdd79b3f0d7c7FFA71295/project-tech
+
 ## Brainstormen
 
 <h3>Sticky notes</h3>
