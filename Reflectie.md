@@ -150,10 +150,11 @@ Afwezig
 
 ## Loïs
 ### Ontwerpproces
-* 
+* Hoe zou ik de matching pagina nog verder kunnen verrijken?
+>
 
 ### Feedbackvragen
-* 
+* Wat vinden jullie van mijn werktempo?
 
 ### Hulpvragen
 * 
