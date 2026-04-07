@@ -41,25 +41,3 @@ Voor het schrijven van JavaScript houden we de volgende richtlijnen aan:
 * Voor naamgeving van variabelen of constanten wordt camelCase gebruikt (`ditIsEenVariabele`)
 * Code wordt geschreven in chronologische volgorde van gebeurtenissen, niet door onderdelen als functies, variabelen en constanten te verzamelen
 * We gebruiken geen Template Literals (`console.log(``Hello, ${firstName}!``)`), maar altijd +-Operators (`console.log(greeting + ', ' + name + '!')`)
-* Wanneer meer dan één eigenschap wordt meegegeven aan een functie, worden deze volledig uitgeschreven. Bijvoorbeeld;
-> **Niet**
-> ```
-> function createMenu(title, body, buttonText, cancellable) {
->   // ...
-> }
->
-> createMenu("Foo", "Bar", "Baz", true);
-> ```
-> **Wel**
-> ```
-> function createMenu({ title, body, buttonText, cancellable }) {
->   // ...
-> }
->
-> createMenu({
->   title: "Foo",
->   body: "Bar",
->   buttonText: "Baz",
->   cancellable: true
-> });
-> ```
