@@ -39,7 +39,6 @@ Voor het schrijven van JavaScript houden we de volgende richtlijnen aan:
 * Er wordt geen code van externe bronnen direct in de code gezet
 * Wanneer een bron is gebruikt, wordt in een comment bronvermelding toegevoegd
 * Voor naamgeving van variabelen of constanten wordt camelCase gebruikt (`ditIsEenVariabele`)
-* Functies worden altijd uitgeschreven; arrow-functies (`(test, test) => {functie}`) worden dus niet gebruikt
 * Code wordt geschreven in chronologische volgorde van gebeurtenissen, niet door onderdelen als functies, variabelen en constanten te verzamelen
 * We gebruiken geen Template Literals (`console.log(``Hello, ${firstName}!``)`), maar altijd +-Operators (`console.log(greeting + ', ' + name + '!')`)
 * Wanneer meer dan één eigenschap wordt meegegeven aan een functie, worden deze volledig uitgeschreven. Bijvoorbeeld;
