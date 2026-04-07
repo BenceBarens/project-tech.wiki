@@ -116,34 +116,40 @@ Afwezig
 ## Joey
 ### Ontwerpproces
 * Op of aanmerkingen op mijn code? Heb ik iets over het hoofd gezien? Werkt iets niet zoals het zou moeten doen?
+> De logica van de database-koppeling zit goed in elkaar. Let er wel op dat de CSS-classes consistent blijven met de rest van het team, zodat we geen conflicten krijgen bij het mergen.
 
 ### Feedbackvragen
-* 
+* Merk je dat ik deze week meer ruimte heb gelaten voor jullie eigen inbreng bij de technische keuzes?
+> Ja, het voelt minder als een 'one-man show'. Je vraagt vaker wat wij ervan vinden voordat je de knoop doorhakt. Dat werkt prettig.
 
 ### Hulpvragen
-* 
+* Zijn er specifieke onderdelen van de front-end waar ik jullie nu meer bij moet ondersteunen?
+> Misschien bij de styling van de interactieve elementen op de matching-pagina, zodat die precies overeenkomen met de prototypes van Loïs.
 
 ## Bence
 ### Ontwerpproces
-* 
+* Heb ik de vertaalslag van ontwerp naar realisatie deze week goed bewaakt?
+> Ja, je houdt de koers goed in de gaten en zorgt dat we niet te ver afwijken van de core features die we gepitcht hebben.
 
 ### Feedbackvragen
-* 
+* Vinden jullie dat ik de balans tussen mijn eigen taken en het overzicht houden op het team goed heb aangepakt?
+> Dit gaat uitstekend. Je bent niet alleen met je eigen werk bezig, maar signaleert ook op tijd wanneer de planning in gevaar komt door kleine bugs.
 
 ### Hulpvragen
-* 
+* Hebben we op dit moment voldoende focus op de 'must-haves' voor de deadline van volgende week?
+> Grotendeels wel, maar laten we morgen even een harde grens trekken voor de extra functies om geen onnodige stress te creëren in de laatste dagen.
 
 ## Guillermo
 ### Ontwerpproces
-* Zijn er nog dingen die er missen op de inlog en/of registrerenpagina?
->
+* Zijn er nog dingen die er missen op de inlog en/of registrerenpagina?
+> De basis staat als een huis. Misschien nog een duidelijke foutmelding toevoegen (bijv. rood kader) voor als een gebruiker een verkeerd wachtwoord invult.
 
 ### Feedbackvragen
 * Toon ik genoeg initiatief?
->
+> Ja, zeker bij het finetunen van de formulieren. Je pakt de technische feedback vanuit de les ook direct op in je code.
 
 * Zijn er dingen waar jullie je aan irriteren in mijn manier van werken?
->
+> Nee, we vinden het juist fijn dat je rustig doorwerkt, maar blijf wel je mening geven tijdens de discussies, want die is waardevol.
 
 ### Hulpvragen
 * -
@@ -151,10 +157,12 @@ Afwezig
 ## Loïs
 ### Ontwerpproces
 * Hoe zou ik de matching pagina nog verder kunnen verrijken?
->
+> Het visuele aspect is heel sterk. Wellicht kun je nog kijken naar kleine micro-interacties, zoals een subtiele animatie wanneer een gebruiker een match krijgt, om het succesgevoel te vergroten.
 
 ### Feedbackvragen
 * Wat vinden jullie van mijn werktempo?
+> Je bent weer helemaal op stoom. Je levert kwalitatief hoogwaardige designs af in een tempo waar de developers direct mee verder kunnen.
 
 ### Hulpvragen
-* 
+* Is de overdracht van mijn ontwerpen naar de developers duidelijk genoeg?
+> Ja, de Figma-omgeving is heel overzichtelijk. De kleurcodes en afmetingen zijn makkelijk over te nemen in de code.
